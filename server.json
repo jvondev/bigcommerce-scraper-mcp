@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/bigcommerce-scraper-mcp",
+  "title": "BigCommerce Product Scraper: Catalogs, Variants & Inventory",
+  "description": "MCP server for BigCommerce storefront catalogs, options, brands, and inventory via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/bigcommerce-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "bigcommerce-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--bigcommerce-scraper.apify.actor/mcp"
+    }
+  ]
+}

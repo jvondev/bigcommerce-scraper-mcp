@@ -1,6 +1,6 @@
 # bigcommerce-scraper-mcp
 
-MCP server for extracting BigCommerce storefront catalogs, options, brands, and inventory via Apify.
+MCP server for BigCommerce storefront catalogs, options, brands, and inventory via Apify.
 
 - Actor page & pricing: [jvon/bigcommerce-scraper](https://apify.com/jvon/bigcommerce-scraper)
 - Transport: Apify Standby HTTP with async run fallback

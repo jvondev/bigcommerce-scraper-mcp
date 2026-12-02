@@ -1,7 +1,8 @@
 {
   "name": "bigcommerce-scraper-mcp",
   "version": "1.0.0",
-  "description": "MCP server for extracting BigCommerce storefront catalogs, options, brands, and inventory via Apify.",
+  "mcpName": "io.github.jvondev/bigcommerce-scraper-mcp",
+  "description": "MCP server for BigCommerce storefront catalogs, options, brands, and inventory via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {
